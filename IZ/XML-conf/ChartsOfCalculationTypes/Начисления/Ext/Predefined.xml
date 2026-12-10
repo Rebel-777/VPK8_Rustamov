@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CalculationTypePredefinedItems" version="2.21">
+	<Item id="876bdb93-4ce7-453b-aa73-5b062555e6c8">
+		<Name>ОплатаПоТарифу</Name>
+		<Code>001</Code>
+		<Description>Оплата по часовому тарифу</Description>
+		<ActionPeriodIsBase>false</ActionPeriodIsBase>
+	</Item>
+	<Item id="6253d68f-7b33-4ee9-a8c7-7dc0f5363261">
+		<Name>Отсутствие</Name>
+		<Code>003</Code>
+		<Description>Отсутствие</Description>
+		<ActionPeriodIsBase>false</ActionPeriodIsBase>
+		<Displaced>
+			<CalculationType>ChartOfCalculationTypes.Начисления.ОплатаПоТарифу</CalculationType>
+		</Displaced>
+	</Item>
+	<Item id="ff75d7bd-f2ab-4086-b732-1e39bf4c8381">
+		<Name>ПремияРуководителя</Name>
+		<Code>002</Code>
+		<Description>Премия руководителя</Description>
+		<ActionPeriodIsBase>false</ActionPeriodIsBase>
+	</Item>
+</PredefinedData>
